@@ -1,0 +1,23 @@
+{
+  "source_dir": "code/LiDAR_snow_sim/splits",
+  "universe_file": "code/LiDAR_snow_sim/splits/all.txt",
+  "snow_light_source": "code/LiDAR_snow_sim/splits/test_snow_light.txt",
+  "snow_light_origin": "GitHub LiDAR_snow_sim official split (local _ori backup used when the worktree was modified)",
+  "snow_heavy_source": "code/LiDAR_snow_sim/splits/test_snow_heavy.txt",
+  "snow_heavy_origin": "GitHub LiDAR_snow_sim official split (local _ori backup used when the worktree was modified)",
+  "counts": {
+    "all": 12475,
+    "clear": 6066,
+    "snow": 3916,
+    "fog": 2493,
+    "clear_train": 3469,
+    "clear_val": 781,
+    "clear_test": 1816,
+    "snow_light": 2512,
+    "snow_heavy": 1404
+  },
+  "checks": {
+    "partition_covers_all": true,
+    "partition_disjoint": true
+  }
+}

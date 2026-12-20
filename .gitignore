@@ -1,0 +1,10 @@
+# Dataset binaries and local experiment outputs must stay outside this repo.
+*.bin
+*.pcd
+*.pkl
+*.npy
+*.npz
+*.pt
+*.pth
+__pycache__/
+.DS_Store
