@@ -16,6 +16,9 @@ Paths inside the nuScenes manifests are relative to that root. For example,
 
 ## Split Indexes
 
+See [`EVALUATION.md`](EVALUATION.md) for the code-backed evaluation protocol,
+metrics, and reproducible commands for KITTI, STF/DENSE, and nuScenes.
+
 | Dataset | Index directory | Main counts |
 |---|---|---:|
 | KITTI | [`splits/kitti`](splits/kitti) | train 3,712; val 3,769; trainval 7,481 |
