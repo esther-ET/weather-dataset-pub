@@ -83,6 +83,12 @@ manifest 为每个 token 保存原始、雨、雾、雪四种点云路径。官�
 - 雾：`weather-nus/Fog-Nuscenes/<00-09>/fog_velodyne/`
 - 雪：`weather-nus/Snow-Nuscenes/<00-09>/snow_velodyne/`
 
+## 天气模拟参数
+
+KITTI/STF 的具体模拟后端、固定和随机参数范围、逐帧参数分配规则、只使用
+外部方法的命令以及输出来源说明，统一整理在
+[`WEATHER_SIMULATION_zh.md`](WEATHER_SIMULATION_zh.md) 中。
+
 ## 评测方法
 
 可执行评测脚本位于 [`evaluation/`](evaluation/)。脚本调用本地 VAE-MAE/OpenPCDet 代码中的评测实现；本仓库不重复打包检测框架和数据集。

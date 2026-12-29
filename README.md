@@ -98,6 +98,12 @@ The corresponding data roots are:
 - fog: `weather-nus/Fog-Nuscenes/<00-09>/fog_velodyne/`
 - snow: `weather-nus/Snow-Nuscenes/<00-09>/snow_velodyne/`
 
+## Weather simulation parameters
+
+The exact KITTI/STF simulation backends, fixed and random parameter ranges,
+per-frame assignment rules, external-only commands, and output provenance are
+documented in [`WEATHER_SIMULATION.md`](WEATHER_SIMULATION.md).
+
 ## Evaluation
 
 The executable scripts are in [`evaluation/`](evaluation/). They use the
